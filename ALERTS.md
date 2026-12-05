@@ -1,0 +1,2 @@
+- **BTCUSDT fell -13.9% in a day.** No action needed: the bot reacts at its daily check, and the exchange stop guards the loss limit.
+- **BTCUSDT fell -24.1% in a week.**
