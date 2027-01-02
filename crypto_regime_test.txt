@@ -1,0 +1,34 @@
+universe: 18 coins, 2017-12-21 -> 2027-01-01
+BTCUSDT: API unavailable (<HTTPError 451: ''>); using Binance monthly archives
+BTCUSDT: 7671 funding prints from archives
+ETHUSDT: API unavailable (<HTTPError 451: ''>); using Binance monthly archives
+ETHUSDT: 7671 funding prints from archives
+regime score available from 2018-12-20; time in each zone: NEUTRAL 51%, RISK_OFF 28%, RISK_ON 20%
+
+BTC, 2018-12-20 -> 2027-01-01 (8.0 years), after 0.12% per side
+                                total_pct  cagr_pct  max_dd_pct  sharpe losing_years  worst_year_pct  orders_per_year  sharpe 2018-2022  sharpe 2022-now P(beats A)
+name                                                                                                                                                               
+A vote_voltgt (live)               2037.2      46.4       -46.8    1.23         2/10           -24.3             43.9              1.70             0.84          -
+B zones alone                       745.4      30.4       -38.6    0.96         3/10           -21.8             34.6              1.40             0.59       0.04
+C score/100 alone                   843.9      32.2       -50.4    0.95         5/10           -29.2             69.0              1.52             0.44       0.02
+D A, off in RISK_OFF               2007.1      46.1       -40.0    1.23         2/10           -14.7             43.8              1.65             0.89        0.5
+E A, halved if funding crowded     1488.0      41.1       -43.4    1.19         2/10           -24.3             56.4              1.70             0.81       0.34
+hold BTC                           1193.8      37.5       -76.6    0.83         4/10           -64.2              0.1              1.51             0.27       0.05
+
+year by year, %:
+           A vote_voltgt (live)  B zones alone  C score/100 alone  D A, off in RISK_OFF  E A, halved if funding crowded  hold BTC
+open_time                                                                                                                        
+2018                        0.0            0.0               -1.9                   0.0                             0.0       1.1
+2019                      103.1           63.7               69.9                  92.1                           103.1      94.3
+2020                      191.6          114.7              182.3                 185.3                           175.1     302.0
+2021                       27.4           32.5               32.2                  27.4                             7.5      59.8
+2022                      -24.3          -21.8              -29.2                 -14.7                           -24.3     -64.2
+2023                      104.8           58.0               64.0                  93.0                           106.0     155.6
+2024                       77.0           85.3               82.0                  77.0                            64.3     121.3
+2025                       -3.1          -13.0               -8.3                  -3.1                            -3.1      -6.3
+2026                        6.4           -8.8              -21.0                   6.8                             6.4     -43.7
+2027                        0.0            0.0               -0.9                   0.0                             0.0      -4.1
+
+P(beats A) = share of 2,000 block-bootstrap resamples where the variant's Sharpe is higher. Below 0.95 means no reliable improvement. 4 variants were tried, so the bar is higher still.
+
+Today: score 23 (RISK_OFF), parts {'btc_trend': 5.0, 'alt_breadth': 10.0, 'funding': 75.0, 'drawdown_vol': 10.0, 'momentum': 35.0}

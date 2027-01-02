@@ -1,0 +1,56 @@
+BTC-USD: 4491 bars 2014-09-17 -> 2027-01-02, median gap 1 day(s)
+   largest daily moves: 2020-03-12 -37.2%, 2017-12-07 +25.2%, 2017-07-20 +23.9%
+gen 5 parents (best before 2017): ['mom[28]|vt40/60', 'mom[28]|vt60/30', 'mom[28]|vt40/60|ema5', 'ma[200]|vt40/60', 'mom[30,90,180]|vt40/60']
+
+######## BTC (searched): 2014-09-17 -> 2027-01-02, test years from 2017
+     pool  wf_best_cagr  wf_best_dd  wf_best_sharpe  wf_robust_cagr  wf_robust_dd  wf_robust_sharpe   PBO    DSR               full_best  full_best_sharpe
+gen                                                                                                                                                       
+0       3          54.9       -83.4            1.11            63.9         -65.5              1.18  0.25  1.000  ma[50,100,200]|vt60/60              1.45
+1      13          38.9       -83.4            0.91            54.9         -61.7              1.14  0.66  1.000  ma[50,100,200]|vt60/60              1.45
+2      56          33.7       -33.2            1.15            42.1         -31.8              1.35  0.48  1.000   ma[20,50,100]|vt40/60              1.57
+3      84          39.2       -33.2            1.26            39.6         -51.8              1.15  0.38  0.995   mom[28]|vt60/60|ma200              1.62
+4     134          39.0       -33.2            1.24            33.7         -41.6              1.08  0.42  0.998   mom[28]|vt60/60|ma200              1.62
+5     174          31.3       -32.3            1.29            37.5         -37.3              1.27  0.45  0.999      ma[42,225]|vt30/60              1.63
+  gen 0 yearly picks: 2017:hold0, 2018:hold0, 2019:ma[50,100,200]|vt60/60, 2020:ma[50,100,200]|vt60/60, 2021:ma[50,100,200]|vt60/60, 2022:ma[50,100,200]|vt60/60, 2023:ma[50,100,200]|vt60/60, 2024:ma[50,100,200]|vt60/60, 2025:ma[50,100,200]|vt60/60, 2026:ma[50,100,200]|vt60/60, 2027:ma[50,100,200]|vt60/60
+  gen 5 yearly picks: 2017:mom[28]|vt40/60, 2018:ma[42,225]|vt30/60, 2019:ma[42,225]|vt30/60, 2020:ma[42,225]|vt30/60, 2021:ma[42,225]|vt30/60, 2022:ma[42,225]|vt30/60, 2023:ma[42,225]|vt30/60, 2024:ma[42,225]|vt30/60, 2025:ma[42,225]|vt30/60, 2026:ma[42,225]|vt30/60, 2027:ma[42,225]|vt30/60
+
+######## ETH (never searched: same pools, same procedure): 2017-12-21 -> 2027-01-01, test years from 2019
+     pool  wf_best_cagr  wf_best_dd  wf_best_sharpe  wf_robust_cagr  wf_robust_dd  wf_robust_sharpe   PBO    DSR               full_best  full_best_sharpe
+gen                                                                                                                                                       
+0       3          25.6       -79.5            0.69            40.3         -73.8              0.87  0.46  0.998  ma[50,100,200]|vt60/60              1.10
+1      13          25.6       -79.5            0.69            54.7         -57.2              1.04  0.38  0.994  ma[50,100,200]|vt60/60              1.10
+2      56          26.9       -73.8            0.73            30.9         -53.0              0.91  0.35  0.995      ma[50,200]|vt60/60              1.18
+3      84          32.1       -52.6            0.87            43.6         -41.5              1.07  0.56  0.933      ma[50,200]|vt60/60              1.18
+4     134          30.8       -53.0            0.85            30.9         -38.7              0.92  0.70  0.954      ma[50,200]|vt60/60              1.18
+5     174          26.9       -53.0            0.81            25.6         -50.7              0.84  0.56  0.969         mom[32]|vt38/60              1.22
+  gen 0 yearly picks: 2019:hold0, 2020:ma[50,100,200]|vt60/60, 2021:ma[50,100,200]|vt60/60, 2022:hold0, 2023:ma[50,100,200]|vt60/60, 2024:ma[50,100,200]|vt60/60, 2025:ma[50,100,200]|vt60/60, 2026:ma[50,100,200]|vt60/60, 2027:ma[50,100,200]|vt60/60
+  gen 5 yearly picks: 2019:kalman0.001|vt60/60, 2020:mom[90]|vt60/30, 2021:kalman0.0001|vt60/60, 2022:ma[20,50,100]|vt60/30|ema5, 2023:mom[60,106,233]|vt32/30, 2024:ma[63,211]|vt34/30, 2025:ma[50,200]|vt60/60|ma200, 2026:mom[32]|vt38/60, 2027:mom[32]|vt38/60
+
+BTC same test years: current rule {'name': 'current', 'total_pct': np.float64(8027.2), 'cagr_pct': np.float64(55.2), 'max_dd_pct': -46.2, 'sharpe': 1.34, 'losing_years': '3/11', 'worst_year_pct': -25.6}
+BTC same test years: hold         {'name': 'hold', 'total_pct': np.float64(4785.9), 'cagr_pct': np.float64(47.5), 'max_dd_pct': -83.4, 'sharpe': 0.92, 'losing_years': '5/11', 'worst_year_pct': -73.6}
+
+ETH same test years: current rule {'name': 'current', 'total_pct': np.float64(1819.7), 'cagr_pct': np.float64(44.7), 'max_dd_pct': -43.2, 'sharpe': 1.1, 'losing_years': '2/9', 'worst_year_pct': -25.1}
+ETH same test years: hold         {'name': 'hold', 'total_pct': np.float64(1079.4), 'cagr_pct': np.float64(36.1), 'max_dd_pct': -79.3, 'sharpe': 0.79, 'losing_years': '5/9', 'worst_year_pct': -67.5}
+Traceback (most recent call last):
+  File "/home/runner/work/Trading/Trading/research/search_loop.py", line 279, in <module>
+    main()
+  File "/home/runner/work/Trading/Trading/research/search_loop.py", line 275, in main
+    fig.savefig("reports/search_loop.png", dpi=80)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/matplotlib/figure.py", line 3515, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/matplotlib/backend_bases.py", line 2289, in print_figure
+    result = print_method(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/matplotlib/backend_bases.py", line 2146, in <lambda>
+    print_method = functools.wraps(meth)(lambda *args, **kwargs: meth(
+                                                                 ^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/matplotlib/backends/backend_agg.py", line 537, in print_png
+    self._print_pil(filename_or_obj, "png", pil_kwargs, metadata)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/matplotlib/backends/backend_agg.py", line 486, in _print_pil
+    mpl.image.imsave(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/matplotlib/image.py", line 1729, in imsave
+    image.save(fname, **pil_kwargs)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py", line 2773, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'reports/search_loop.png'
